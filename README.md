@@ -276,7 +276,8 @@ pip3 install faiss-gpu
 
 🔗 **Download Link**: 
   1. [Baidu Disk](https://pan.baidu.com/s/1xYzvams9X972rGBm-RgY_g?pwd=mmmm )  
-  2. Google Drive (will be released soon)
+  2. [Model Scope](https://www.modelscope.cn/datasets/JinjieGu/MM-UAV)
+  3. Google Drive (will be released soon)
 
 📦 **Extracted Size**: ~400 GB  
 
